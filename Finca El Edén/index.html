@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Finca El Edén</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+    <div class="container header-container">
+        <div class="logo">Finca <strong>El Edén</strong></div>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#casa">La Finca</a>
+            <a href="#galeria">Galería</a>
+            <a href="#video">Video</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </div>
+</header>
+
+<section id="inicio" class="hero">
+    <div class="hero-overlay"></div> <!-- capa para oscurecer la imagen y que el texto resalte -->
+    <div class="hero-content">
+        <h1>Bienvenidos a Finca El Edén</h1>
+        <p>Descubre la tranquilidad en plena naturaleza</p>
+        <button onclick="scrollToSection('contacto')" class="btn-primary">Contacto</button>
+    </div>
+</section>
+
+<section id="casa" class="section">
+    <div class="container">
+        <h2>La Finca</h2>
+        <p>
+        Casa rural totalmente equipada con piscina, barbacoa y amplias habitaciones.
+        Ideal para familias y grupos que buscan descanso y naturaleza.
+        </p>
+    </div>
+</section>
+
+<section id="galeria" class="section gray">
+    <div class="container">
+        <h2>Galería</h2>
+
+        <div class="gallery-wrapper">
+            <button class="gallery-btn" onclick="scrollGallery(-1)">&#10094;</button>
+            <div class="gallery" id="gallery">
+				<!-- Piscina -->
+				<img src="img/galeria/piscina1.jpg" alt="Piscina1">
+				<img src="img/galeria/piscina2.jpg" alt="Piscina2">
+				<img src="img/galeria/piscina3.jpg" alt="Piscina3">
+				<img src="img/galeria/piscina4.jpg" alt="Piscina4">
+				<!-- Barbacoa -->
+				<img src="img/galeria/barbacoa1.jpg" alt="Barbacoa1">
+				<img src="img/galeria/barbacoa2.jpg" alt="Barbacoa2">
+				<!-- Cesped -->
+				<img src="img/galeria/cesped1.jpg" alt="cesped1">
+				<img src="img/galeria/cesped1.jpg" alt="cesped2">
+				<img src="img/galeria/cesped1.jpg" alt="cesped3">
+				<!-- Niños -->
+				<img src="img/galeria/niños1.jpg" alt="niños1">
+				<img src="img/galeria/niños2.jpg" alt="niños2">
+				<img src="img/galeria/niños3.jpg" alt="niños3">
+				<!-- Billar -->
+				<img src="img/galeria/billar.jpg" alt="billar">
+				<!-- Noche -->
+				<img src="img/galeria/noche1.jpg" alt="noche1">
+				<img src="img/galeria/noche2.jpg" alt="noche1">
+				<!-- Cartel -->
+				<img src="img/galeria/cartel.jpg" alt="cartel">
+				<!-- Decoración -->
+				<img src="img/galeria/sofas.jpg" alt="sofas">
+            </div>
+            <button class="gallery-btn" onclick="scrollGallery(1)">&#10095;</button>
+        </div>
+
+        <!--<p class="info">Puedes añadir más imágenes copiando la línea &lt;img&gt; dentro del div gallery.</p> -->
+    </div>
+</section>
+
+<div id="lightbox" class="lightbox" onclick="closeLightbox(event)">
+    <img id="lightbox-img" src="" alt="">
+</div>
+
+<!-- ================= VIDEO ================= -->
+<section id="video" class="section">
+    <div class="container">
+        <h2>Recorrido de la Finca</h2>
+
+        <video controls class="video">
+            <source src="img/videos/bienvenidos.mp4" type="video/mp4">
+            Tu navegador no soporta video HTML5.
+        </video>
+
+        <!--<p class="info">Coloca tu archivo de video dentro de la carpeta img.</p> -->
+    </div>
+</section>
+
+<!-- ================= FOOTER CONTACTO ================= -->
+
+<footer id="contacto">
+    <div class="container footer-container">
+
+        <div class="footer-info">
+            <h3>Contacto</h3>
+            <p><strong>Teléfono Contacto :</strong> +34 666 66 66 66</p>
+			<p><strong>Teléfono:</strong> +34 777 77 77 77</p>
+            <p><strong>Email:</strong> info@casarural.com</p>
+			<p><strong>Dirección:</strong> Lugar los Sotos Nuevos, 39, 30708 Torre-Pacheco, Murcia</p>
+            <p>
+                <strong>Instagram:</strong> 
+                <a href="https://www.instagram.com/fincaedentp/" target="_blank">
+                    @fincaedentp
+                </a>
+            </p>
+        </div>
+
+        <div class="footer-map">
+            <h3>Ubicación</h3>
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d788.5249341573929!2d-0.9626489677552507!3d37.76425952792902!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd636db56f7f920b%3A0x31005df40f7c416!2sLugar%20los%20Sotos%20Nuevos%2C%2039%2C%2030708%20Torre-Pacheco%2C%20Murcia!5e0!3m2!1ses!2ses!4v1771187896975!5m2!1ses!2ses" 
+                width="100%" 
+                height="250" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy">
+            </iframe>
+            <!--<p class="info">Puedes cambiar el mapa copiando el código embed de Google Maps.</p>-->
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Finca El Edén - Todos los derechos reservados</p>
+    </div>
+
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
